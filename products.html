@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>بطاقات شحن التطبيقات والألعاب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {font-family:'Cairo',sans-serif;background:#f7f7f7;margin:0;}
+    header,footer {background:#222;color:#fff;text-align:center;padding:20px;}
+    nav {background:#444;padding:10px;text-align:center;}
+    nav a {color:#fff;margin:10px;text-decoration:none;}
+    .container {padding:30px;}
+    .products {display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+    .product {background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);width:220px;}
+    .product img {width:100px;height:100px;object-fit:contain;}
+    .product h3 {margin:10px 0;}
+    .product p {margin:8px 0;}
+    .product .price {color:#2196f3;font-weight:bold;}
+    .product button {background:#4caf50;color:#fff;border:none;padding:10px 15px;border-radius:5px;cursor:pointer;}
+  </style>
+</head>
+<body>
+<header>
+  <h1>بطاقات شحن التطبيقات والألعاب</h1>
+</header>
+<nav>
+  <a href="#">الرئيسية</a>
+  <a href="#">البطاقات</a>
+  <a href="#">تواصل معنا</a>
+  <a href="#">تسجيل الدخول</a>
+</nav>
+<div class="container">
+  <h2>اختر البطاقة المناسبة</h2>
+  <div class="products">
+    <div class="product">
+      <img src="googleplay.png" alt="Google Play">
+      <h3>Google Play</h3>
+      <p>بطاقة شحن 50 ريال</p>
+      <p class="price">السعر: 52 ريال</p>
+      <button onclick="alert('يرجى التواصل عبر واتساب لإتمام الشراء')">شراء</button>
+    </div>
+    <div class="product">
+      <img src="appstore.png" alt="App Store">
+      <h3>App Store</h3>
+      <p>بطاقة شحن 25 دولار</p>
+      <p class="price">السعر: 100 ريال</p>
+      <button onclick="alert('يرجى التواصل عبر واتساب لإتمام الشراء')">شراء</button>
+    </div>
+    <div class="product">
+      <img src="pubg.png" alt="PUBG">
+      <h3>PUBG UC</h3>
+      <p>340 UC</p>
+      <p class="price">السعر: 18 ريال</p>
+      <button onclick="alert('يرجى التواصل عبر واتساب لإتمام الشراء')">شراء</button>
+    </div>
+    <!-- أضف المزيد حسب رغبتك -->
+  </div>
+</div>
+<footer>
+  جميع الحقوق محفوظة &copy; 2025 متجر شحن التطبيقات والألعاب
+</footer>
+</body>
+</html>
